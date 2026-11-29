@@ -1,0 +1,25 @@
+{
+  "name": "@aily-project/board-ch32v203c6",
+  "nickname": "CH32V203C6",
+  "version": "1.0.7",
+  "description": "CH32V203C6T6 RISC-V microcontroller in a LQFP-48 package, 144 MHz, 32 KB flash and 10 KB RAM (WCH Arduino core).",
+  "description_en": "CH32V203C6T6 RISC-V microcontroller in a LQFP-48 package, 144 MHz, 32 KB flash and 10 KB RAM (WCH Arduino core).",
+  "description_zh_cn": "CH32V203C6T6 沁恒 RISC-V 芯片，LQFP-48 封装，主频 144 MHz；WCH Arduino 内核配置为 32 KB Flash、10 KB RAM。",
+  "description_zh_hk": "CH32V203C6T6 沁恆 RISC-V 晶片，LQFP-48 封裝，時脈 144 MHz；WCH Arduino 核心配置為 32 KB Flash、10 KB RAM。",
+  "brand": "WCH",
+  "keywords": [
+    "WCH",
+    "CH32V203C6",
+    "CH32",
+    "RISC-V"
+  ],
+  "url": "https://github.com/openwch/arduino_core_ch32",
+  "license": "ISC",
+  "state": "alpha",
+  "boardDependencies": {
+    "@aily-project/sdk-ch32v": "1.0.7",
+    "@aily-project/compiler-riscv-wch-gcc": "15.2.0",
+    "@aily-project/tool-openocd-wch": "2.12.0",
+    "@aily-project/tool-ctags": "5.8.0"
+  }
+}

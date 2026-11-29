@@ -1,0 +1,112 @@
+{
+  "name": "CH32V003F4",
+  "version": "1.0.0",
+  "description": "CH32V003F4P6 RISC-V microcontroller in a TSSOP-20 package, 48 MHz, 16 KB flash and 2 KB RAM (WCH Arduino core).",
+  "compilerTool": "aily-builder",
+  "core": "WCH:ch32v",
+  "mcu": "ch32v003f4",
+  "type": "WCH:ch32v:CH32V00x_EVT",
+  "compilerParam": "compile -v -b WCH:ch32v:CH32V00x_EVT",
+  "analogPins": [
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PC4", "PC4"],
+    ["PD2", "PD2"],
+    ["PD3", "PD3"],
+    ["PD4", "PD4"],
+    ["PD5", "PD5"],
+    ["PD6", "PD6"]
+  ],
+  "digitalPins": [
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PC0", "PC0"],
+    ["PC1", "PC1"],
+    ["PC2", "PC2"],
+    ["PC3", "PC3"],
+    ["PC4", "PC4"],
+    ["PC5", "PC5"],
+    ["PC6", "PC6"],
+    ["PC7", "PC7"],
+    ["PD0", "PD0"],
+    ["PD1", "PD1"],
+    ["PD2", "PD2"],
+    ["PD3", "PD3"],
+    ["PD4", "PD4"],
+    ["PD5", "PD5"],
+    ["PD6", "PD6"],
+    ["PD7", "PD7"]
+  ],
+  "pwmPins": [
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PC0", "PC0"],
+    ["PC3", "PC3"],
+    ["PC4", "PC4"],
+    ["PD0", "PD0"],
+    ["PD1", "PD1"],
+    ["PD2", "PD2"],
+    ["PD3", "PD3"],
+    ["PD4", "PD4"],
+    ["PD7", "PD7"]
+  ],
+  "servoPins": [],
+  "serialPort": [
+    ["Serial", "Serial"]
+  ],
+  "serialPins": {
+    "Serial": [
+      ["RX", "PD6"],
+      ["TX", "PD5"]
+    ]
+  },
+  "serialSpeed": [
+    ["1200", "1200"],
+    ["9600", "9600"],
+    ["14400", "14400"],
+    ["19200", "19200"],
+    ["38400", "38400"],
+    ["57600", "57600"],
+    ["115200", "115200"],
+    ["230400", "230400"],
+    ["460800", "460800"],
+    ["921600", "921600"]
+  ],
+  "spi": [
+    ["SPI", "SPI"]
+  ],
+  "spiPins": {
+    "SPI": [
+      ["MOSI", "PC6"],
+      ["MISO", "PC7"],
+      ["SCK", "PC5"],
+      ["SS", "PC4"]
+    ]
+  },
+  "spiClockDivide": [
+    ["2", "SPI_CLOCK_DIV2"],
+    ["4", "SPI_CLOCK_DIV4"],
+    ["8", "SPI_CLOCK_DIV8"],
+    ["16", "SPI_CLOCK_DIV16"],
+    ["32", "SPI_CLOCK_DIV32"],
+    ["64", "SPI_CLOCK_DIV64"],
+    ["128", "SPI_CLOCK_DIV128"]
+  ],
+  "i2c": [
+    ["I2C", "Wire"]
+  ],
+  "i2cPins": {
+    "Wire": [
+      ["SDA", "PC1"],
+      ["SCL", "PC2"]
+    ]
+  },
+  "i2cSpeed": [
+    ["100kHz", "100000L"],
+    ["400kHz", "400000L"],
+    ["1MHz", "1000000L"]
+  ],
+  "builtinLed": [],
+  "interruptPins": [],
+  "interruptMode": []
+}

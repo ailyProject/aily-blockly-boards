@@ -1,0 +1,101 @@
+{
+  "name": "CH32L103C8",
+  "version": "1.0.0",
+  "description": "CH32L103C8T6 RISC-V microcontroller in a LQFP-48 package, 96 MHz, 64 KB flash and 20 KB RAM (WCH Arduino core).",
+  "compilerTool": "aily-builder",
+  "core": "WCH:ch32v",
+  "mcu": "ch32l103c8",
+  "type": "WCH:ch32v:CH32L10x_EVT",
+  "compilerParam": "compile -v -b WCH:ch32v:CH32L10x_EVT",
+  "analogPins": [
+    ["PA0", "PA0"],
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PA3", "PA3"],
+    ["PA4", "PA4"],
+    ["PA5", "PA5"]
+  ],
+  "digitalPins": [
+    ["PA0", "PA0"],
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PA3", "PA3"],
+    ["PA4", "PA4"],
+    ["PA5", "PA5"],
+    ["PA8", "13"],
+    ["PA9", "PA9"],
+    ["PA10", "PA10"],
+    ["PB0", "PB0"],
+    ["PB1", "PB1"],
+    ["PB4", "8"],
+    ["PB6", "9"],
+    ["PB7", "10"],
+    ["PB8", "11"],
+    ["PB9", "12"],
+    ["PB10", "PB10"],
+    ["PB11", "PB11"],
+    ["PB12", "PB12"],
+    ["PB13", "PB13"],
+    ["PB14", "PB14"],
+    ["PB15", "PB15"]
+  ],
+  "pwmPins": [
+    ["PA0", "PA0"],
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PA3", "PA3"],
+    ["PA8", "13"],
+    ["PA9", "PA9"],
+    ["PA10", "PA10"],
+    ["PB0", "PB0"],
+    ["PB1", "PB1"],
+    ["PB6", "9"],
+    ["PB7", "10"],
+    ["PB8", "11"],
+    ["PB9", "12"],
+    ["PB13", "PB13"],
+    ["PB14", "PB14"]
+  ],
+  "servoPins": [],
+  "serialPort": [
+    ["Serial", "Serial"]
+  ],
+  "serialPins": {
+    "Serial": [
+      ["RX", "PA10"],
+      ["TX", "PA9"]
+    ]
+  },
+  "serialSpeed": [
+    ["1200", "1200"],
+    ["9600", "9600"],
+    ["14400", "14400"],
+    ["19200", "19200"],
+    ["38400", "38400"],
+    ["57600", "57600"],
+    ["115200", "115200"],
+    ["230400", "230400"],
+    ["460800", "460800"],
+    ["921600", "921600"]
+  ],
+  "spi": [],
+  "spiPins": {},
+  "spiClockDivide": [],
+  "i2c": [
+    ["I2C", "Wire"]
+  ],
+  "i2cPins": {
+    "Wire": [
+      ["SDA", "PB11"],
+      ["SCL", "PB10"]
+    ]
+  },
+  "i2cSpeed": [
+    ["100kHz", "100000L"],
+    ["400kHz", "400000L"],
+    ["1MHz", "1000000L"]
+  ],
+  "builtinLed": [],
+  "interruptPins": [],
+  "interruptMode": []
+}

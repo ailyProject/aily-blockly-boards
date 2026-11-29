@@ -1,0 +1,7 @@
+{
+  "WCH": {
+    "OPTIMIZE": "Otimização",
+    "DEBUG": "Símbolos de depuração e registros do núcleo",
+    "RUNTIME": "Biblioteca de tempo de execução C"
+  }
+}

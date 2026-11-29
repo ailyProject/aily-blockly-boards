@@ -1,0 +1,128 @@
+{
+  "name": "CH32X035G8",
+  "version": "1.0.0",
+  "description": "CH32X035G8U6 RISC-V microcontroller in a QFN-28 package, 48 MHz, 62 KB flash and 20 KB RAM (WCH Arduino core).",
+  "compilerTool": "aily-builder",
+  "core": "WCH:ch32v",
+  "mcu": "ch32x035g8",
+  "type": "WCH:ch32v:CH32X035_EVT",
+  "compilerParam": "compile -v -b WCH:ch32v:CH32X035_EVT",
+  "analogPins": [
+    ["PA0", "PA0"],
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PA3", "PA3"],
+    ["PA4", "PA4"],
+    ["PA5", "PA5"],
+    ["PA6", "PA6"],
+    ["PA7", "PA7"],
+    ["PB0", "PB0"],
+    ["PB1", "PB1"],
+    ["PC0", "PC0"],
+    ["PC3", "20"]
+  ],
+  "digitalPins": [
+    ["PA0", "PA0"],
+    ["PA1", "PA1"],
+    ["PA2", "PA2"],
+    ["PA3", "PA3"],
+    ["PA4", "PA4"],
+    ["PA5", "PA5"],
+    ["PA6", "PA6"],
+    ["PA7", "PA7"],
+    ["PB0", "PB0"],
+    ["PB1", "PB1"],
+    ["PB3", "PB3"],
+    ["PB4", "PB4"],
+    ["PB6", "PB6"],
+    ["PB7", "PB7"],
+    ["PB8", "PB8"],
+    ["PB9", "PB9"],
+    ["PB10", "PB10"],
+    ["PB11", "PB11"],
+    ["PB12", "PB12"],
+    ["PC0", "PC0"],
+    ["PC3", "20"],
+    ["PC14", "PC14"],
+    ["PC15", "PC15"],
+    ["PC16", "PC16"],
+    ["PC17", "PC17"],
+    ["PC18", "PC18"],
+    ["PC19", "PC19"]
+  ],
+  "pwmPins": [
+    ["PA6", "PA6"],
+    ["PA7", "PA7"],
+    ["PB0", "PB0"],
+    ["PB1", "PB1"],
+    ["PB3", "PB3"],
+    ["PB9", "PB9"],
+    ["PB10", "PB10"],
+    ["PB11", "PB11"],
+    ["PB12", "PB12"],
+    ["PC0", "PC0"],
+    ["PC14", "PC14"],
+    ["PC15", "PC15"],
+    ["PC16", "PC16"],
+    ["PC19", "PC19"]
+  ],
+  "servoPins": [],
+  "serialPort": [
+    ["Serial", "Serial"]
+  ],
+  "serialPins": {
+    "Serial": [
+      ["RX", "PB11"],
+      ["TX", "PB10"]
+    ]
+  },
+  "serialSpeed": [
+    ["1200", "1200"],
+    ["9600", "9600"],
+    ["14400", "14400"],
+    ["19200", "19200"],
+    ["38400", "38400"],
+    ["57600", "57600"],
+    ["115200", "115200"],
+    ["230400", "230400"],
+    ["460800", "460800"],
+    ["921600", "921600"]
+  ],
+  "spi": [
+    ["SPI", "SPI"]
+  ],
+  "spiPins": {
+    "SPI": [
+      ["MOSI", "PA7"],
+      ["MISO", "PA6"],
+      ["SCK", "PA5"],
+      ["SS", "PA4"]
+    ]
+  },
+  "spiClockDivide": [
+    ["2", "SPI_CLOCK_DIV2"],
+    ["4", "SPI_CLOCK_DIV4"],
+    ["8", "SPI_CLOCK_DIV8"],
+    ["16", "SPI_CLOCK_DIV16"],
+    ["32", "SPI_CLOCK_DIV32"],
+    ["64", "SPI_CLOCK_DIV64"],
+    ["128", "SPI_CLOCK_DIV128"]
+  ],
+  "i2c": [
+    ["I2C", "Wire"]
+  ],
+  "i2cPins": {
+    "Wire": [
+      ["SDA", "PC17"],
+      ["SCL", "PC16"]
+    ]
+  },
+  "i2cSpeed": [
+    ["100kHz", "100000L"],
+    ["400kHz", "400000L"],
+    ["1MHz", "1000000L"]
+  ],
+  "builtinLed": [],
+  "interruptPins": [],
+  "interruptMode": []
+}

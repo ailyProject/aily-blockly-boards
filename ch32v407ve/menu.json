@@ -1,0 +1,23 @@
+[
+  {
+    "sep": true
+  },
+  {
+    "name": "WCH.OPTIMIZE",
+    "icon": "fa-light fa-gauge",
+    "children": [],
+    "key": "opt"
+  },
+  {
+    "name": "WCH.DEBUG",
+    "icon": "fa-light fa-bug",
+    "children": [],
+    "key": "dbg"
+  },
+  {
+    "name": "WCH.RUNTIME",
+    "icon": "fa-light fa-code",
+    "children": [],
+    "key": "rtlib"
+  }
+]

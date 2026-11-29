@@ -1,0 +1,22 @@
+{
+  "name": "project_",
+  "version": "1.0.0",
+  "description": "",
+  "board": "CH32L103C8",
+  "dependencies": {
+    "@aily-project/board-ch32l103c8": "1.0.7",
+    "@aily-project/lib-core-io": "1.0.0",
+    "@aily-project/lib-core-logic": "0.0.1",
+    "@aily-project/lib-core-loop": "0.0.1",
+    "@aily-project/lib-core-math": "0.0.1",
+    "@aily-project/lib-core-text": "1.0.0",
+    "@aily-project/lib-core-serial": "0.0.1",
+    "@aily-project/lib-core-time": "0.0.1",
+    "@aily-project/lib-core-variables": "1.0.1"
+  },
+  "projectConfig": {
+    "pnum": "CH32L103C8T6",
+    "clock": "96MHz_HSI",
+    "upload_method": "swdMethod"
+  }
+}

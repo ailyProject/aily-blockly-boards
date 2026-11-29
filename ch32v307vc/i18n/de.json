@@ -1,0 +1,8 @@
+{
+  "WCH": {
+    "CLOCK": "Takt",
+    "OPTIMIZE": "Optimierung",
+    "DEBUG": "Debugsymbole und Core-Logs",
+    "RUNTIME": "C-Laufzeitbibliothek"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@aily-project/board-ch32x035g8",
+  "nickname": "CH32X035G8",
+  "version": "1.0.7",
+  "description": "CH32X035G8U6 RISC-V microcontroller in a QFN-28 package, 48 MHz, 62 KB flash and 20 KB RAM (WCH Arduino core).",
+  "description_en": "CH32X035G8U6 RISC-V microcontroller in a QFN-28 package, 48 MHz, 62 KB flash and 20 KB RAM (WCH Arduino core).",
+  "description_zh_cn": "CH32X035G8U6 沁恒 RISC-V 芯片，QFN-28 封装，主频 48 MHz；WCH Arduino 内核配置为 62 KB Flash、20 KB RAM。",
+  "description_zh_hk": "CH32X035G8U6 沁恆 RISC-V 晶片，QFN-28 封裝，時脈 48 MHz；WCH Arduino 核心配置為 62 KB Flash、20 KB RAM。",
+  "brand": "WCH",
+  "keywords": [
+    "WCH",
+    "CH32X035G8",
+    "CH32",
+    "RISC-V"
+  ],
+  "url": "https://github.com/openwch/arduino_core_ch32",
+  "license": "ISC",
+  "state": "alpha",
+  "boardDependencies": {
+    "@aily-project/sdk-ch32v": "1.0.7",
+    "@aily-project/compiler-riscv-wch-gcc": "15.2.0",
+    "@aily-project/tool-openocd-wch": "2.12.0",
+    "@aily-project/tool-ctags": "5.8.0"
+  }
+}

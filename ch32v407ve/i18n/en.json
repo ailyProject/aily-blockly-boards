@@ -1,0 +1,7 @@
+{
+  "WCH": {
+    "OPTIMIZE": "Optimization",
+    "DEBUG": "Debug Symbols and Core Logs",
+    "RUNTIME": "C Runtime Library"
+  }
+}
