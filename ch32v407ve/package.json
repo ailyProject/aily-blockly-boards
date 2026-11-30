@@ -15,7 +15,7 @@
   ],
   "url": "https://github.com/openwch/arduino_core_ch32",
   "license": "ISC",
-  "state": "alpha",
+  "state": "todo",
   "boardDependencies": {
     "@aily-project/sdk-ch32v": "1.0.7",
     "@aily-project/compiler-riscv-wch-gcc": "15.2.0",
