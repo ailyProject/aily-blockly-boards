@@ -2,7 +2,7 @@
   "name": "project_",
   "version": "1.0.0",
   "description": "",
-  "board": "Wifiduino ESP32S31dev",
+  "board": "Wifiduino S31 Dev",
   "dependencies": {
     "@aily-project/board-oj_esp32s31dev": "4.0.0",
     "@aily-project/lib-core-io": "1.0.0",
@@ -12,7 +12,9 @@
     "@aily-project/lib-core-serial": "0.0.1",
     "@aily-project/lib-core-text": "1.0.0",
     "@aily-project/lib-core-time": "0.0.1",
-    "@aily-project/lib-core-variables": "1.0.1"
+    "@aily-project/lib-core-variables": "1.0.1",
+    "@aily-project/lib-ov3660": "1.0.0",
+    "@aily-project/lib-esp32-sd-mmc": "0.0.2"
   },
   "projectConfig": {
     "JTAGAdapter": "default",
