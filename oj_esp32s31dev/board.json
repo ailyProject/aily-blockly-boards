@@ -1,7 +1,7 @@
 {
-  "name": "Wifiduino ESP32S31dev",
+  "name": "Wifiduino S31 Dev",
   "version": "1.0.0",
-  "description": "Wifiduino ESP32S31dev (ESP32-S31-WROOM-3): dual Type-C (CH343P USB-UART with auto-download + native USB 2.0 OTG), 24-pin DVP camera interface, 4-bit SDIO TF card slot, W25Q128 SPI Flash footprint, WS2812 RGB LED (GPIO39), RESET/BOOT buttons, dual 22-pin headers",
+  "description": "Wifiduino S31 Dev (ESP32-S31-WROOM-3): dual Type-C (CH343P USB-UART with auto-download + native USB 2.0 OTG), 24-pin DVP camera interface, 4-bit SDIO TF card slot, W25Q128 SPI Flash footprint, WS2812 RGB LED (GPIO39), RESET/BOOT buttons, dual 22-pin headers",
   "compilerTool": "aily-builder",
   "core": "esp32:esp32",
   "mcu": "esp32s31",
@@ -869,6 +869,9 @@
   ],
   "cameraConfig": {
     "interface": "dvp",
+    "supportedModels": [
+      "ov3660"
+    ],
     "pins": {
       "pwdn": "-1",
       "rst": "-1",
