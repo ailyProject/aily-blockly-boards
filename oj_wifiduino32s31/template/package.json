@@ -1,0 +1,36 @@
+{
+  "name": "project_",
+  "version": "1.0.0",
+  "description": "",
+  "board": "Wifiduino32 S31",
+  "dependencies": {
+    "@aily-project/board-oj_wifiduino32s31": "4.0.0",
+    "@aily-project/lib-core-io": "1.0.0",
+    "@aily-project/lib-core-logic": "0.0.1",
+    "@aily-project/lib-core-loop": "0.0.1",
+    "@aily-project/lib-core-math": "0.0.1",
+    "@aily-project/lib-core-text": "1.0.0",
+    "@aily-project/lib-core-serial": "0.0.1",
+    "@aily-project/lib-core-time": "0.0.1",
+    "@aily-project/lib-core-variables": "1.0.1",
+    "@aily-project/lib-es8389": "1.0.0",
+    "@aily-project/lib-ov3660": "1.0.0",
+    "@aily-project/lib-esp32-sd-mmc": "0.0.2",
+    "@aily-project/lib-esp32-usb-host": "1.0.0",
+    "@aily-project/lib-fastled": "1.0.5"
+  },
+  "projectConfig": {
+    "JTAGAdapter": "default",
+    "FlashSize": "16M",
+    "USBMode": "hwcdc",
+    "CDCOnBoot": "cdc",
+    "MSCOnBoot": "default",
+    "DFUOnBoot": "default",
+    "UploadMode": "default",
+    "PartitionScheme": "app3M_fat9M_16MB",
+    "UploadSpeed": "921600",
+    "DebugLevel": "none",
+    "EraseFlash": "none",
+    "ZigbeeMode": "default"
+  }
+}
