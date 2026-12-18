@@ -1,0 +1,34 @@
+{
+  "name": "project_",
+  "version": "1.0.0",
+  "description": "",
+  "board": "SmartPad 43",
+  "dependencies": {
+    "@aily-project/board-oj_smartpad_43": "4.0.0",
+    "@aily-project/lib-core-io": "1.0.0",
+    "@aily-project/lib-core-logic": "0.0.1",
+    "@aily-project/lib-core-loop": "0.0.1",
+    "@aily-project/lib-core-math": "0.0.1",
+    "@aily-project/lib-core-text": "1.0.0",
+    "@aily-project/lib-core-serial": "0.0.1",
+    "@aily-project/lib-core-time": "0.0.1",
+    "@aily-project/lib-core-variables": "1.0.1"
+  },
+  "projectConfig": {
+    "ChipVariant": "postv3",
+    "JTAGAdapter": "default",
+    "PSRAM": "enabled",
+    "USBMode": "hwcdc",
+    "CDCOnBoot": "cdc",
+    "MSCOnBoot": "default",
+    "DFUOnBoot": "default",
+    "UploadMode": "default",
+    "PartitionScheme": "app3M_fat9M_16MB",
+    "FlashMode": "qio",
+    "FlashFreq": "80",
+    "FlashSize": "16M",
+    "UploadSpeed": "921600",
+    "DebugLevel": "none",
+    "EraseFlash": "none"
+  }
+}

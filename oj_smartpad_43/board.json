@@ -1,0 +1,635 @@
+{
+  "name": "SmartPad 43",
+  "version": "1.0.0",
+  "description": "SmartPad 43 (OpenJumper ESP32-P4 + ESP32-C6): 4.3-inch 480x800 MIPI DSI ST7701S LCD, GT911 I2C touch, ES8311 + NS4150 audio, MIPI CSI OV02C10 camera, 4-bit SDIO TF card, MAX485 RS485, dual Type-C, IP5306 battery charger, 2x13 expansion header",
+  "compilerTool": "aily-builder",
+  "core": "esp32:esp32",
+  "mcu": "esp32p4",
+  "type": "esp32:esp32:esp32p4",
+  "compilerParam": "compile -v -b esp32:esp32:esp32p4",
+  "analogPins": [
+    [
+      "GPIO49",
+      "49"
+    ],
+    [
+      "GPIO50",
+      "50"
+    ],
+    [
+      "GPIO51",
+      "51"
+    ],
+    [
+      "GPIO52",
+      "52"
+    ],
+    [
+      "GPIO53/BAT_ADC",
+      "53"
+    ]
+  ],
+  "digitalPins": [
+    [
+      "GPIO5/LCD_RST",
+      "5"
+    ],
+    [
+      "GPIO7/I2C_SDA",
+      "7"
+    ],
+    [
+      "GPIO8/I2C_SCL",
+      "8"
+    ],
+    [
+      "GPIO9/I2S_DOUT",
+      "9"
+    ],
+    [
+      "GPIO10/I2S_LRCK",
+      "10"
+    ],
+    [
+      "GPIO11/PA_CTRL",
+      "11"
+    ],
+    [
+      "GPIO12/I2S_SCLK",
+      "12"
+    ],
+    [
+      "GPIO13/I2S_MCLK",
+      "13"
+    ],
+    [
+      "GPIO21/TOUCH_INT",
+      "21"
+    ],
+    [
+      "GPIO22/TOUCH_RST",
+      "22"
+    ],
+    [
+      "GPIO23/LCD_BL",
+      "23"
+    ],
+    [
+      "GPIO26/RS485_TX",
+      "26"
+    ],
+    [
+      "GPIO27/RS485_RX",
+      "27"
+    ],
+    [
+      "GPIO28",
+      "28"
+    ],
+    [
+      "GPIO29",
+      "29"
+    ],
+    [
+      "GPIO30",
+      "30"
+    ],
+    [
+      "GPIO31",
+      "31"
+    ],
+    [
+      "GPIO32",
+      "32"
+    ],
+    [
+      "GPIO33",
+      "33"
+    ],
+    [
+      "GPIO34",
+      "34"
+    ],
+    [
+      "GPIO35/BOOT",
+      "35"
+    ],
+    [
+      "GPIO36/STRAP",
+      "36"
+    ],
+    [
+      "GPIO37/TX0",
+      "37"
+    ],
+    [
+      "GPIO38/RX0",
+      "38"
+    ],
+    [
+      "GPIO39/SD_D0",
+      "39"
+    ],
+    [
+      "GPIO40/SD_D1",
+      "40"
+    ],
+    [
+      "GPIO41/SD_D2",
+      "41"
+    ],
+    [
+      "GPIO42/SD_D3",
+      "42"
+    ],
+    [
+      "GPIO43/SD_CLK",
+      "43"
+    ],
+    [
+      "GPIO44/SD_CMD",
+      "44"
+    ],
+    [
+      "GPIO45",
+      "45"
+    ],
+    [
+      "GPIO48/I2S_DIN",
+      "48"
+    ],
+    [
+      "GPIO49",
+      "49"
+    ],
+    [
+      "GPIO50",
+      "50"
+    ],
+    [
+      "GPIO51",
+      "51"
+    ],
+    [
+      "GPIO52",
+      "52"
+    ],
+    [
+      "GPIO53/BAT_ADC",
+      "53"
+    ]
+  ],
+  "pwmPins": [
+    [
+      "GPIO23/LCD_BL",
+      "23"
+    ],
+    [
+      "GPIO28",
+      "28"
+    ],
+    [
+      "GPIO29",
+      "29"
+    ],
+    [
+      "GPIO30",
+      "30"
+    ],
+    [
+      "GPIO31",
+      "31"
+    ],
+    [
+      "GPIO32",
+      "32"
+    ],
+    [
+      "GPIO33",
+      "33"
+    ],
+    [
+      "GPIO34",
+      "34"
+    ],
+    [
+      "GPIO35",
+      "35"
+    ],
+    [
+      "GPIO49",
+      "49"
+    ],
+    [
+      "GPIO50",
+      "50"
+    ],
+    [
+      "GPIO51",
+      "51"
+    ],
+    [
+      "GPIO52",
+      "52"
+    ]
+  ],
+  "servoPins": [
+    [
+      "GPIO28",
+      "28"
+    ],
+    [
+      "GPIO29",
+      "29"
+    ],
+    [
+      "GPIO30",
+      "30"
+    ],
+    [
+      "GPIO31",
+      "31"
+    ],
+    [
+      "GPIO32",
+      "32"
+    ],
+    [
+      "GPIO33",
+      "33"
+    ],
+    [
+      "GPIO34",
+      "34"
+    ],
+    [
+      "GPIO35",
+      "35"
+    ],
+    [
+      "GPIO49",
+      "49"
+    ],
+    [
+      "GPIO50",
+      "50"
+    ],
+    [
+      "GPIO51",
+      "51"
+    ],
+    [
+      "GPIO52",
+      "52"
+    ]
+  ],
+  "serialPort": [
+    [
+      "Serial",
+      "Serial"
+    ]
+  ],
+  "cdcSerialPort": [
+    [
+      "Serial (USB CDC)",
+      "Serial"
+    ]
+  ],
+  "serialPins": {
+    "Serial": [
+      [
+        "RX",
+        "38"
+      ],
+      [
+        "TX",
+        "37"
+      ]
+    ]
+  },
+  "serialSpeed": [
+    [
+      "1200",
+      "1200"
+    ],
+    [
+      "9600",
+      "9600"
+    ],
+    [
+      "14400",
+      "14400"
+    ],
+    [
+      "19200",
+      "19200"
+    ],
+    [
+      "38400",
+      "38400"
+    ],
+    [
+      "57600",
+      "57600"
+    ],
+    [
+      "115200",
+      "115200"
+    ],
+    [
+      "230400",
+      "230400"
+    ],
+    [
+      "460800",
+      "460800"
+    ],
+    [
+      "921600",
+      "921600"
+    ]
+  ],
+  "spi": [
+    [
+      "SPI",
+      "SPI"
+    ]
+  ],
+  "spiPins": {
+    "SPI": [
+      [
+        "MOSI",
+        "32"
+      ],
+      [
+        "MISO",
+        "33"
+      ],
+      [
+        "SCK",
+        "36"
+      ],
+      [
+        "SS",
+        "26"
+      ]
+    ]
+  },
+  "spiClockDivide": [
+    [
+      "2 (8MHz)",
+      "SPI_CLOCK_DIV2"
+    ],
+    [
+      "4 (4MHz)",
+      "SPI_CLOCK_DIV4"
+    ],
+    [
+      "8 (2MHz)",
+      "SPI_CLOCK_DIV8"
+    ],
+    [
+      "16 (1MHz)",
+      "SPI_CLOCK_DIV16"
+    ],
+    [
+      "32 (500KHz)",
+      "SPI_CLOCK_DIV32"
+    ],
+    [
+      "64 (250KHz)",
+      "SPI_CLOCK_DIV64"
+    ],
+    [
+      "128 (125KHz)",
+      "SPI_CLOCK_DIV128"
+    ]
+  ],
+  "i2c": [
+    [
+      "I2C Onboard",
+      "Wire"
+    ]
+  ],
+  "i2cPins": {
+    "Wire": [
+      [
+        "SDA",
+        "7"
+      ],
+      [
+        "SCL",
+        "8"
+      ]
+    ]
+  },
+  "i2cSpeed": [
+    [
+      "100kHz",
+      "100000L"
+    ],
+    [
+      "400kHz",
+      "400000L"
+    ],
+    [
+      "800kHz",
+      "800000L"
+    ]
+  ],
+  "interruptPins": [
+    [
+      "GPIO21/TOUCH_INT",
+      "21"
+    ],
+    [
+      "GPIO28",
+      "28"
+    ],
+    [
+      "GPIO29",
+      "29"
+    ],
+    [
+      "GPIO30",
+      "30"
+    ],
+    [
+      "GPIO31",
+      "31"
+    ],
+    [
+      "GPIO32",
+      "32"
+    ],
+    [
+      "GPIO33",
+      "33"
+    ],
+    [
+      "GPIO34",
+      "34"
+    ],
+    [
+      "GPIO35/BOOT",
+      "35"
+    ],
+    [
+      "GPIO49",
+      "49"
+    ],
+    [
+      "GPIO50",
+      "50"
+    ],
+    [
+      "GPIO51",
+      "51"
+    ],
+    [
+      "GPIO52",
+      "52"
+    ]
+  ],
+  "interruptMode": [
+    [
+      "RISING",
+      "RISING"
+    ],
+    [
+      "FALLING",
+      "FALLING"
+    ],
+    [
+      "CHANGE",
+      "CHANGE"
+    ],
+    [
+      "ONLOW",
+      "ONLOW"
+    ],
+    [
+      "ONHIGH",
+      "ONHIGH"
+    ],
+    [
+      "ONLOW_WE",
+      "ONLOW_WE"
+    ],
+    [
+      "ONHIGH_WE",
+      "ONHIGH_WE"
+    ]
+  ],
+  "powerDomains": {
+    "VO3": 2500,
+    "VO4": 3300
+  },
+  "coprocessor": {
+    "model": "ESP32-C6",
+    "transport": "ESP-Hosted SDIO 4-bit",
+    "pins": {
+      "clk": "18",
+      "cmd": "19",
+      "d0": "14",
+      "d1": "15",
+      "d2": "16",
+      "d3": "17",
+      "reset": "54"
+    }
+  },
+  "displayConfig": {
+    "controller": "st7701s",
+    "interface": "mipi_dsi",
+    "lanes": 2,
+    "width": 480,
+    "height": 800,
+    "pins": {
+      "rst": "5",
+      "bl": "23"
+    }
+  },
+  "touchConfig": {
+    "controller": "gt911",
+    "interface": "i2c",
+    "address": "0x5D",
+    "pins": {
+      "sda": "7",
+      "scl": "8",
+      "int": "21",
+      "rst": "22"
+    }
+  },
+  "audioConfig": {
+    "codec": "es8311",
+    "amplifier": "ns4150",
+    "address": "0x18",
+    "pins": {
+      "mclk": "13",
+      "sclk": "12",
+      "lrck": "10",
+      "dout": "9",
+      "din": "48",
+      "sda": "7",
+      "scl": "8",
+      "pa": "11"
+    }
+  },
+  "cameraConfig": {
+    "interface": "mipi_csi",
+    "lanes": 2,
+    "supportedModels": [
+      "ov02c10"
+    ],
+    "pins": {
+      "sda": "7",
+      "scl": "8",
+      "rst": "-1",
+      "pwdn": "-1"
+    }
+  },
+  "sdCardPins": {
+    "clk": "43",
+    "cmd": "44",
+    "d0": "39",
+    "d1": "40",
+    "d2": "41",
+    "d3": "42"
+  },
+  "rs485Config": {
+    "transceiver": "max485",
+    "autoDirection": true,
+    "pins": {
+      "tx": "26",
+      "rx": "27"
+    }
+  },
+  "batteryConfig": {
+    "charger": "ip5306",
+    "interface": "adc",
+    "pins": {
+      "adc": "53"
+    }
+  },
+  "buttonConfig": {
+    "activeLevel": 0,
+    "pins": {
+      "button": "35"
+    }
+  },
+  "reservedPins": {
+    "esp32C6": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "54"
+    ],
+    "usbSerialJtag": [
+      "24",
+      "25"
+    ]
+  }
+}
