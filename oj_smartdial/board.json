@@ -1,0 +1,477 @@
+{
+  "name": "SmartDial",
+  "version": "1.0.0",
+  "description": "SmartDial (OpenJumper ESP32-S31): 1.8-inch 360x360 round QSPI ST77916 LCD, CST816S I2C touch, DRV2605L LRA haptic driver, SSCM110100 rotary encoder, ES8389 + NS4150B audio with dual analog mics and 3.5 mm jack, 4-bit SDMMC TF card, 12x WS2812E RGB ring, TP4055 battery charger, dual-orientation Type-C",
+  "compilerTool": "aily-builder",
+  "core": "esp32:esp32",
+  "mcu": "esp32s31",
+  "type": "esp32:esp32:esp32s31",
+  "compilerParam": "compile -v -b esp32:esp32:esp32s31",
+  "analogPins": [
+    [
+      "GPIO51/BAT_ADC",
+      "51"
+    ]
+  ],
+  "digitalPins": [
+    [
+      "GPIO2/KNOB_B",
+      "2"
+    ],
+    [
+      "GPIO3/KNOB_A",
+      "3"
+    ],
+    [
+      "GPIO7/LCD_BL",
+      "7"
+    ],
+    [
+      "GPIO8/TP_INT",
+      "8"
+    ],
+    [
+      "GPIO9/TP_RST",
+      "9"
+    ],
+    [
+      "GPIO10/TP_SDA",
+      "10"
+    ],
+    [
+      "GPIO11/TP_SCL",
+      "11"
+    ],
+    [
+      "GPIO12/LCD_SCK",
+      "12"
+    ],
+    [
+      "GPIO13/LCD_CS",
+      "13"
+    ],
+    [
+      "GPIO14/LCD_D0",
+      "14"
+    ],
+    [
+      "GPIO15/LCD_D1",
+      "15"
+    ],
+    [
+      "GPIO16/LCD_D2",
+      "16"
+    ],
+    [
+      "GPIO17/LCD_D3",
+      "17"
+    ],
+    [
+      "GPIO18/LCD_RST",
+      "18"
+    ],
+    [
+      "GPIO19/LCD_TE",
+      "19"
+    ],
+    [
+      "GPIO20/SD_D0",
+      "20"
+    ],
+    [
+      "GPIO21/SD_D1",
+      "21"
+    ],
+    [
+      "GPIO22/SD_D2",
+      "22"
+    ],
+    [
+      "GPIO23/SD_D3",
+      "23"
+    ],
+    [
+      "GPIO24/SD_CLK",
+      "24"
+    ],
+    [
+      "GPIO25/SD_CMD",
+      "25"
+    ],
+    [
+      "GPIO42/AUDIO_SDA",
+      "42"
+    ],
+    [
+      "GPIO43/AUDIO_SCL",
+      "43"
+    ],
+    [
+      "GPIO44/I2S_SCLK",
+      "44"
+    ],
+    [
+      "GPIO45/I2S_DOUT",
+      "45"
+    ],
+    [
+      "GPIO46/I2S_LRCK",
+      "46"
+    ],
+    [
+      "GPIO47/I2S_DIN",
+      "47"
+    ],
+    [
+      "GPIO49/PA_CTRL",
+      "49"
+    ],
+    [
+      "GPIO51/BAT_ADC",
+      "51"
+    ],
+    [
+      "GPIO58/TX0",
+      "58"
+    ],
+    [
+      "GPIO59/RX0",
+      "59"
+    ],
+    [
+      "GPIO61/BOOT/WS2812",
+      "61"
+    ]
+  ],
+  "pwmPins": [
+    [
+      "GPIO7/LCD_BL",
+      "7"
+    ]
+  ],
+  "serialPort": [
+    [
+      "Serial",
+      "Serial"
+    ]
+  ],
+  "cdcSerialPort": [
+    [
+      "Serial (USB CDC)",
+      "Serial"
+    ]
+  ],
+  "serialPins": {
+    "Serial": [
+      [
+        "RX",
+        "59"
+      ],
+      [
+        "TX",
+        "58"
+      ]
+    ]
+  },
+  "serialSpeed": [
+    [
+      "1200",
+      "1200"
+    ],
+    [
+      "9600",
+      "9600"
+    ],
+    [
+      "14400",
+      "14400"
+    ],
+    [
+      "19200",
+      "19200"
+    ],
+    [
+      "38400",
+      "38400"
+    ],
+    [
+      "57600",
+      "57600"
+    ],
+    [
+      "115200",
+      "115200"
+    ],
+    [
+      "230400",
+      "230400"
+    ],
+    [
+      "460800",
+      "460800"
+    ],
+    [
+      "921600",
+      "921600"
+    ]
+  ],
+  "spi": [
+    [
+      "SPI LCD",
+      "SPI"
+    ]
+  ],
+  "spiPins": {
+    "SPI": [
+      [
+        "MOSI",
+        "14"
+      ],
+      [
+        "MISO",
+        "15"
+      ],
+      [
+        "SCK",
+        "12"
+      ],
+      [
+        "SS",
+        "13"
+      ]
+    ]
+  },
+  "spiClockDivide": [
+    [
+      "2 (8MHz)",
+      "SPI_CLOCK_DIV2"
+    ],
+    [
+      "4 (4MHz)",
+      "SPI_CLOCK_DIV4"
+    ],
+    [
+      "8 (2MHz)",
+      "SPI_CLOCK_DIV8"
+    ],
+    [
+      "16 (1MHz)",
+      "SPI_CLOCK_DIV16"
+    ],
+    [
+      "32 (500KHz)",
+      "SPI_CLOCK_DIV32"
+    ],
+    [
+      "64 (250KHz)",
+      "SPI_CLOCK_DIV64"
+    ],
+    [
+      "128 (125KHz)",
+      "SPI_CLOCK_DIV128"
+    ]
+  ],
+  "i2c": [
+    [
+      "I2C Touch/Haptic",
+      "Wire"
+    ],
+    [
+      "I2C Audio",
+      "Wire1"
+    ]
+  ],
+  "i2cPins": {
+    "Wire": [
+      [
+        "SDA",
+        "10"
+      ],
+      [
+        "SCL",
+        "11"
+      ]
+    ],
+    "Wire1": [
+      [
+        "SDA",
+        "42"
+      ],
+      [
+        "SCL",
+        "43"
+      ]
+    ]
+  },
+  "i2cSpeed": [
+    [
+      "100kHz",
+      "100000L"
+    ],
+    [
+      "400kHz",
+      "400000L"
+    ],
+    [
+      "800kHz",
+      "800000L"
+    ]
+  ],
+  "interruptPins": [
+    [
+      "GPIO2/KNOB_B",
+      "2"
+    ],
+    [
+      "GPIO3/KNOB_A",
+      "3"
+    ],
+    [
+      "GPIO8/TP_INT",
+      "8"
+    ],
+    [
+      "GPIO19/LCD_TE",
+      "19"
+    ],
+    [
+      "GPIO61/BOOT/WS2812",
+      "61"
+    ]
+  ],
+  "interruptMode": [
+    [
+      "RISING",
+      "RISING"
+    ],
+    [
+      "FALLING",
+      "FALLING"
+    ],
+    [
+      "CHANGE",
+      "CHANGE"
+    ],
+    [
+      "ONLOW",
+      "ONLOW"
+    ],
+    [
+      "ONHIGH",
+      "ONHIGH"
+    ],
+    [
+      "ONLOW_WE",
+      "ONLOW_WE"
+    ],
+    [
+      "ONHIGH_WE",
+      "ONHIGH_WE"
+    ]
+  ],
+  "displayConfig": {
+    "controller": "st77916",
+    "interface": "qspi",
+    "width": 360,
+    "height": 360,
+    "frequency": 40000000,
+    "pins": {
+      "sclk": "12",
+      "cs": "13",
+      "d0": "14",
+      "d1": "15",
+      "d2": "16",
+      "d3": "17",
+      "rst": "18",
+      "te": "19",
+      "bl": "7"
+    }
+  },
+  "touchConfig": {
+    "controller": "cst816s",
+    "interface": "i2c",
+    "address": "0x15",
+    "pins": {
+      "sda": "10",
+      "scl": "11",
+      "int": "8",
+      "rst": "9"
+    }
+  },
+  "hapticConfig": {
+    "controller": "drv2605l",
+    "actuator": "lra",
+    "interface": "i2c",
+    "address": "0x5A",
+    "pins": {
+      "sda": "10",
+      "scl": "11"
+    }
+  },
+  "knobConfig": {
+    "model": "sscm110100",
+    "type": "rotary_encoder",
+    "pins": {
+      "a": "3",
+      "b": "2"
+    }
+  },
+  "audioConfig": {
+    "codec": "es8389",
+    "amplifier": "ns4150b",
+    "address": "0x10",
+    "useMclk": false,
+    "pins": {
+      "mclk": "-1",
+      "sclk": "44",
+      "lrck": "46",
+      "dout": "45",
+      "din": "47",
+      "sda": "42",
+      "scl": "43",
+      "pa": "49"
+    }
+  },
+  "sdCardPins": {
+    "clk": "24",
+    "cmd": "25",
+    "d0": "20",
+    "d1": "21",
+    "d2": "22",
+    "d3": "23"
+  },
+  "ws2812Pin": "61",
+  "ws2812Config": {
+    "count": 12,
+    "model": "ws2812e",
+    "pins": {
+      "din": "61"
+    }
+  },
+  "batteryConfig": {
+    "charger": "tp4055",
+    "interface": "adc",
+    "pins": {
+      "adc": "51"
+    }
+  },
+  "buttonConfig": {
+    "activeLevel": 0,
+    "pins": {
+      "button": "61"
+    }
+  },
+  "reservedPins": {
+    "usbSerialJtag": [
+      "33",
+      "34"
+    ],
+    "strapping": [
+      "36",
+      "60"
+    ],
+    "audioMclkShortedToDout": [
+      "48"
+    ]
+  }
+}
