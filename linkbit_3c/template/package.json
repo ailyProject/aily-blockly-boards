@@ -5,7 +5,7 @@
   "board": "linkbit 三色屏",
   "dependencies": {
     "@aily-project/board-linkbit_3c": "3.3.10",
-    "@aily-project/lib-gxepd2": "1.6.10",
+    "@aily-project/lib-gxepd2": "~1.6.9",
     "@aily-project/lib-fastled": "1.0.5",
     "@aily-project/lib-bq27220": "1.0.1",
     "@aily-project/lib-onebutton": "0.0.3",
