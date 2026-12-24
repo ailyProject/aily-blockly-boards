@@ -1,41 +1,13 @@
 {
     "name": "OJBadge",
-    "version": "1.0.1",
-    "description": "OJBadge是一块ESP32-S3 智能终端，带1.28寸GC9A01圆形彩屏(240×240)、电容触摸、I2S 音频、电池管理,支持 USB 与 Wi-Fi/蓝牙。",
+    "version": "1.0.2",
+    "description": "OJBadge是一块ESP32-S3 智能终端，带1.28寸GC9A01圆形彩屏(240×240)、CST816S电容触摸、ES8311 I2S音频、BQ27220电量管理，支持 USB 与 Wi-Fi/蓝牙。",
     "compilerTool": "aily-builder",
     "core": "esp32:esp32",
     "mcu": "esp32s3",
     "type": "esp32:esp32:esp32s3",
     "compilerParam": "compile -v -b esp32:esp32:esp32s3 --build-property build.flash_size=16MB --build-property build.partitions=app3M_fat9M_16MB --build-property build.cdc_on_boot=1",
     "analogPins": [
-        [
-            "IO1",
-            "1"
-        ],
-        [
-            "IO2",
-            "2"
-        ],
-        [
-            "IO3",
-            "3"
-        ],
-        [
-            "IO4",
-            "4"
-        ],
-        [
-            "IO5",
-            "5"
-        ],
-        [
-            "IO8",
-            "8"
-        ],
-        [
-            "IO9",
-            "9"
-        ],
         [
             "IO15",
             "15"
@@ -51,40 +23,12 @@
             "0"
         ],
         [
-            "IO1",
-            "1"
-        ],
-        [
-            "IO2",
-            "2"
-        ],
-        [
-            "IO3",
-            "3"
-        ],
-        [
-            "IO4",
-            "4"
-        ],
-        [
-            "IO5",
-            "5"
-        ],
-        [
             "I2C_SDA",
             "6"
         ],
         [
             "I2C_SCL",
             "7"
-        ],
-        [
-            "IO8",
-            "8"
-        ],
-        [
-            "IO9",
-            "9"
         ],
         [
             "LCD_MOSI",
@@ -115,7 +59,7 @@
             "16"
         ],
         [
-            "LCD_CTRL",
+            "PA_CTRL",
             "17"
         ],
         [
@@ -123,16 +67,8 @@
             "18"
         ],
         [
-            "IO35",
-            "35"
-        ],
-        [
-            "IO36",
-            "36"
-        ],
-        [
-            "IO37",
-            "37"
+            "IO21/LED",
+            "21"
         ],
         [
             "TOUCH_INT",
@@ -143,7 +79,7 @@
             "39"
         ],
         [
-            "I2S_DOUT",
+            "I2S_DIN",
             "40"
         ],
         [
@@ -151,7 +87,7 @@
             "41"
         ],
         [
-            "I2S_DIN",
+            "I2S_DOUT",
             "42"
         ],
         [
@@ -169,86 +105,40 @@
         [
             "TOUCH_RST",
             "46"
-        ],
-        [
-            "IO47",
-            "47"
-        ],
-        [
-            "IO48",
-            "48"
         ]
     ],
     "pwmPins": [
         [
-            "IO1",
-            "1"
-        ],
-        [
-            "IO2",
-            "2"
-        ],
-        [
-            "IO3",
-            "3"
-        ],
-        [
-            "IO4",
-            "4"
-        ],
-        [
-            "IO5",
-            "5"
-        ],
-        [
-            "IO8",
-            "8"
-        ],
-        [
-            "IO9",
-            "9"
-        ],
-        [
             "IO15",
             "15"
+        ],
+        [
+            "LCD_BL",
+            "16"
+        ],
+        [
+            "PA_CTRL",
+            "17"
         ],
         [
             "IO18",
             "18"
         ],
         [
-            "IO35",
-            "35"
-        ],
-        [
-            "IO36",
-            "36"
-        ],
-        [
-            "IO37",
-            "37"
-        ],
-        [
-            "IO47",
-            "47"
-        ],
-        [
-            "IO48",
-            "48"
+            "IO21/LED",
+            "21"
         ]
     ],
     "serialPort": [
         [
             "Serial",
             "Serial"
-        ],
+        ]
+    ],
+    "cdcSerialPort": [
         [
-            "Serial1",
-            "Serial1"
-        ],
-        [
-            "Serial2",
-            "Serial2"
+            "Serial (USB CDC)",
+            "Serial"
         ]
     ],
     "serialSpeed": [
@@ -347,11 +237,11 @@
     ],
     "i2c": [
         [
-            "I2C",
+            "I2C Audio",
             "Wire"
         ],
         [
-            "I2C1",
+            "I2C Touch/Gauge",
             "Wire1"
         ]
     ],
@@ -391,38 +281,16 @@
             "1000000L"
         ]
     ],
+    "builtinLed": [
+        [
+            "BUILTIN_LED",
+            "21"
+        ]
+    ],
     "interruptPins": [
         [
             "IO0/KEY",
             "0"
-        ],
-        [
-            "IO1",
-            "1"
-        ],
-        [
-            "IO2",
-            "2"
-        ],
-        [
-            "IO3",
-            "3"
-        ],
-        [
-            "IO4",
-            "4"
-        ],
-        [
-            "IO5",
-            "5"
-        ],
-        [
-            "IO8",
-            "8"
-        ],
-        [
-            "IO9",
-            "9"
         ],
         [
             "IO15",
@@ -433,24 +301,12 @@
             "18"
         ],
         [
-            "IO35",
-            "35"
+            "IO21/LED",
+            "21"
         ],
         [
-            "IO36",
-            "36"
-        ],
-        [
-            "IO37",
-            "37"
-        ],
-        [
-            "IO47",
-            "47"
-        ],
-        [
-            "IO48",
-            "48"
+            "TOUCH_INT",
+            "38"
         ]
     ],
     "interruptMode": [
@@ -494,9 +350,58 @@
             "cs": "13",
             "dc": "14",
             "rst": "11",
-            "bl": "16",
-            "sda": "6",
-            "scl": "7"
+            "bl": "16"
         }
+    },
+    "touchConfig": {
+        "controller": "cst816s",
+        "interface": "i2c",
+        "address": "0x15",
+        "pins": {
+            "sda": "43",
+            "scl": "44",
+            "int": "38",
+            "rst": "46"
+        }
+    },
+    "audioConfig": {
+        "codec": "es8311",
+        "address": "0x18",
+        "pins": {
+            "mclk": "45",
+            "sclk": "39",
+            "lrck": "41",
+            "din": "40",
+            "dout": "42",
+            "sda": "6",
+            "scl": "7",
+            "pa": "17"
+        }
+    },
+    "batteryConfig": {
+        "gauge": "bq27220",
+        "interface": "i2c",
+        "address": "0x55",
+        "pins": {
+            "sda": "43",
+            "scl": "44"
+        }
+    },
+    "buttonConfig": {
+        "activeLevel": 0,
+        "pins": {
+            "button": "0"
+        }
+    },
+    "reservedPins": {
+        "usb": [
+            "19",
+            "20"
+        ],
+        "octalPsram": [
+            "35",
+            "36",
+            "37"
+        ]
     }
 }
