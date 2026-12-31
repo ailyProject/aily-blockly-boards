@@ -1,7 +1,7 @@
 {
   "name": "OJ Hachimo",
   "version": "1.0.0",
-  "description": "OJ Hachimo (OpenJumper Wifiduino S31 Dev + ojshxx10 bottom board + ojmoBph3092 RGB adapter): 2.8-inch 480x640 RGB565 IPS LCD (EP28062S-V1, ST7701S, 640x480 landscape via PPA), GT963/GT911 I2C capacitive touch, 3 mechanical buttons (SW1-SW3), 2-axis analog joystick with click, WS2812 RGB LED (GPIO39), CH343P USB-UART0 + native USB 2.0 HS OTG",
+  "description": "OJ Hachimo (OpenJumper Wifiduino S31 Dev + ojshxx10 bottom board + ojmoBph3092 RGB adapter): 2.8-inch 480x640 RGB565 IPS LCD (EP28062S-V1, ST7701S, 640x480 landscape via PPA), GT963/GT911 I2C capacitive touch, 3 mechanical buttons (SW1-SW3), 2-axis analog joystick with click, WS2812 RGB LED (GPIO39), CH343P USB-UART0 + native USB 2.0 HS OTG (note: GPIO20-25 share core board TF card slot; do not insert microSD while using LCD)",
   "compilerTool": "aily-builder",
   "core": "esp32:esp32",
   "mcu": "esp32s31",
@@ -253,7 +253,7 @@
       ],
       [
         "MISO",
-        ""
+        "-1"
       ],
       [
         "SCK",
@@ -383,9 +383,19 @@
     "controller": "st7701s",
     "panel": "EP28062S-V1",
     "interface": "rgb",
+    "dataWidth": 16,
     "width": 480,
     "height": 640,
     "pclkHz": 16000000,
+    "timing": {
+      "hsyncPulseWidth": 2,
+      "hsyncBackPorch": 44,
+      "hsyncFrontPorch": 46,
+      "vsyncPulseWidth": 2,
+      "vsyncBackPorch": 14,
+      "vsyncFrontPorch": 16,
+      "pclkActiveNeg": 1
+    },
     "pins": {
       "cs": "25",
       "sclk": "8",
