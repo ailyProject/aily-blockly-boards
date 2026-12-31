@@ -1,0 +1,599 @@
+{
+  "name": "Fake Pod Nano",
+  "version": "1.0.0",
+  "description": "Fake Pod Nano (OpenJumper ESP32-S31NRV32): 2.0-inch 460x460 QSPI AMOLED (AM200Q460460FLS1, CO5300 + CST820), CS43131 Hi-Fi DAC with 3.5 mm headphone jack and 1.8V level shifters, MSM261D4030H1CPM PDM mic, AXP2101 PMU, QMI8658C IMU, PCF85063ATL RTC, 4-bit SDMMC TF card, dual-orientation Type-C, 10-pin FPC expansion",
+  "compilerTool": "aily-builder",
+  "core": "esp32:esp32",
+  "mcu": "esp32s31",
+  "type": "esp32:esp32:esp32s31",
+  "compilerParam": "compile -v -b esp32:esp32:esp32s31",
+  "analogPins": [
+    [
+      "GPIO56",
+      "56"
+    ],
+    [
+      "GPIO57",
+      "57"
+    ]
+  ],
+  "digitalPins": [
+    [
+      "GPIO2/PDM_DATA",
+      "2"
+    ],
+    [
+      "GPIO6/PDM_SCK",
+      "6"
+    ],
+    [
+      "GPIO7/EXT",
+      "7"
+    ],
+    [
+      "GPIO8/EXT",
+      "8"
+    ],
+    [
+      "GPIO9/EXT",
+      "9"
+    ],
+    [
+      "GPIO10/EXT",
+      "10"
+    ],
+    [
+      "GPIO11/EXT",
+      "11"
+    ],
+    [
+      "GPIO12/EXT",
+      "12"
+    ],
+    [
+      "GPIO13/EXT",
+      "13"
+    ],
+    [
+      "GPIO14/EXT",
+      "14"
+    ],
+    [
+      "GPIO20/SD_D0",
+      "20"
+    ],
+    [
+      "GPIO21/SD_D1",
+      "21"
+    ],
+    [
+      "GPIO22/SD_D2",
+      "22"
+    ],
+    [
+      "GPIO23/SD_D3",
+      "23"
+    ],
+    [
+      "GPIO24/SD_CLK",
+      "24"
+    ],
+    [
+      "GPIO25/SD_CMD",
+      "25"
+    ],
+    [
+      "GPIO35/LCD_TE",
+      "35"
+    ],
+    [
+      "GPIO36/LCD_RST",
+      "36"
+    ],
+    [
+      "GPIO37/LCD_CS",
+      "37"
+    ],
+    [
+      "GPIO38/LCD_SCK",
+      "38"
+    ],
+    [
+      "GPIO39/LCD_D0",
+      "39"
+    ],
+    [
+      "GPIO40/LCD_D1",
+      "40"
+    ],
+    [
+      "GPIO42/LCD_D2",
+      "42"
+    ],
+    [
+      "GPIO43/LCD_D3",
+      "43"
+    ],
+    [
+      "GPIO44/LCD_VCI_EN",
+      "44"
+    ],
+    [
+      "GPIO45/TP_INT",
+      "45"
+    ],
+    [
+      "GPIO46/TP_RST",
+      "46"
+    ],
+    [
+      "GPIO47/I2C_SCL",
+      "47"
+    ],
+    [
+      "GPIO48/I2C_SDA",
+      "48"
+    ],
+    [
+      "GPIO49/PMU_IRQ",
+      "49"
+    ],
+    [
+      "GPIO50/DAC_SDIN",
+      "50"
+    ],
+    [
+      "GPIO51/DAC_LRCK",
+      "51"
+    ],
+    [
+      "GPIO52/DAC_BCK",
+      "52"
+    ],
+    [
+      "GPIO53/DAC_RST",
+      "53"
+    ],
+    [
+      "GPIO54/DAC_SCL",
+      "54"
+    ],
+    [
+      "GPIO55/DAC_SDA",
+      "55"
+    ],
+    [
+      "GPIO58/TX0",
+      "58"
+    ],
+    [
+      "GPIO59/RX0",
+      "59"
+    ],
+    [
+      "GPIO61/BOOT",
+      "61"
+    ]
+  ],
+  "pwmPins": [
+    [
+      "GPIO7/EXT",
+      "7"
+    ],
+    [
+      "GPIO8/EXT",
+      "8"
+    ],
+    [
+      "GPIO9/EXT",
+      "9"
+    ],
+    [
+      "GPIO10/EXT",
+      "10"
+    ],
+    [
+      "GPIO11/EXT",
+      "11"
+    ],
+    [
+      "GPIO12/EXT",
+      "12"
+    ],
+    [
+      "GPIO13/EXT",
+      "13"
+    ],
+    [
+      "GPIO14/EXT",
+      "14"
+    ]
+  ],
+  "servoPins": [
+    [
+      "GPIO7/EXT",
+      "7"
+    ],
+    [
+      "GPIO8/EXT",
+      "8"
+    ],
+    [
+      "GPIO9/EXT",
+      "9"
+    ],
+    [
+      "GPIO10/EXT",
+      "10"
+    ],
+    [
+      "GPIO11/EXT",
+      "11"
+    ],
+    [
+      "GPIO12/EXT",
+      "12"
+    ],
+    [
+      "GPIO13/EXT",
+      "13"
+    ],
+    [
+      "GPIO14/EXT",
+      "14"
+    ]
+  ],
+  "serialPort": [
+    [
+      "Serial",
+      "Serial"
+    ]
+  ],
+  "cdcSerialPort": [
+    [
+      "Serial (USB CDC)",
+      "Serial"
+    ]
+  ],
+  "serialPins": {
+    "Serial": [
+      [
+        "RX",
+        "59"
+      ],
+      [
+        "TX",
+        "58"
+      ]
+    ]
+  },
+  "serialSpeed": [
+    [
+      "1200",
+      "1200"
+    ],
+    [
+      "9600",
+      "9600"
+    ],
+    [
+      "14400",
+      "14400"
+    ],
+    [
+      "19200",
+      "19200"
+    ],
+    [
+      "38400",
+      "38400"
+    ],
+    [
+      "57600",
+      "57600"
+    ],
+    [
+      "115200",
+      "115200"
+    ],
+    [
+      "230400",
+      "230400"
+    ],
+    [
+      "460800",
+      "460800"
+    ],
+    [
+      "921600",
+      "921600"
+    ]
+  ],
+  "spi": [
+    [
+      "SPI LCD",
+      "SPI"
+    ]
+  ],
+  "spiPins": {
+    "SPI": [
+      [
+        "MOSI",
+        "39"
+      ],
+      [
+        "MISO",
+        "40"
+      ],
+      [
+        "SCK",
+        "38"
+      ],
+      [
+        "SS",
+        "37"
+      ]
+    ]
+  },
+  "spiClockDivide": [
+    [
+      "2 (8MHz)",
+      "SPI_CLOCK_DIV2"
+    ],
+    [
+      "4 (4MHz)",
+      "SPI_CLOCK_DIV4"
+    ],
+    [
+      "8 (2MHz)",
+      "SPI_CLOCK_DIV8"
+    ],
+    [
+      "16 (1MHz)",
+      "SPI_CLOCK_DIV16"
+    ],
+    [
+      "32 (500KHz)",
+      "SPI_CLOCK_DIV32"
+    ],
+    [
+      "64 (250KHz)",
+      "SPI_CLOCK_DIV64"
+    ],
+    [
+      "128 (125KHz)",
+      "SPI_CLOCK_DIV128"
+    ]
+  ],
+  "i2c": [
+    [
+      "I2C Onboard (Touch/PMU/IMU/RTC)",
+      "Wire"
+    ],
+    [
+      "I2C DAC (1.8V CS43131)",
+      "Wire1"
+    ]
+  ],
+  "i2cPins": {
+    "Wire": [
+      [
+        "SDA",
+        "48"
+      ],
+      [
+        "SCL",
+        "47"
+      ]
+    ],
+    "Wire1": [
+      [
+        "SDA",
+        "55"
+      ],
+      [
+        "SCL",
+        "54"
+      ]
+    ]
+  },
+  "i2cSpeed": [
+    [
+      "100kHz",
+      "100000L"
+    ],
+    [
+      "400kHz",
+      "400000L"
+    ],
+    [
+      "800kHz",
+      "800000L"
+    ]
+  ],
+  "interruptPins": [
+    [
+      "GPIO7/EXT",
+      "7"
+    ],
+    [
+      "GPIO8/EXT",
+      "8"
+    ],
+    [
+      "GPIO9/EXT",
+      "9"
+    ],
+    [
+      "GPIO10/EXT",
+      "10"
+    ],
+    [
+      "GPIO11/EXT",
+      "11"
+    ],
+    [
+      "GPIO12/EXT",
+      "12"
+    ],
+    [
+      "GPIO13/EXT",
+      "13"
+    ],
+    [
+      "GPIO14/EXT",
+      "14"
+    ],
+    [
+      "GPIO35/LCD_TE",
+      "35"
+    ],
+    [
+      "GPIO45/TP_INT",
+      "45"
+    ],
+    [
+      "GPIO49/PMU_IRQ",
+      "49"
+    ],
+    [
+      "GPIO61/BOOT",
+      "61"
+    ]
+  ],
+  "interruptMode": [
+    [
+      "RISING",
+      "RISING"
+    ],
+    [
+      "FALLING",
+      "FALLING"
+    ],
+    [
+      "CHANGE",
+      "CHANGE"
+    ],
+    [
+      "ONLOW",
+      "ONLOW"
+    ],
+    [
+      "ONHIGH",
+      "ONHIGH"
+    ],
+    [
+      "ONLOW_WE",
+      "ONLOW_WE"
+    ],
+    [
+      "ONHIGH_WE",
+      "ONHIGH_WE"
+    ]
+  ],
+  "displayConfig": {
+    "controller": "co5300",
+    "panel": "AM200Q460460FLS1",
+    "interface": "qspi",
+    "width": 460,
+    "height": 460,
+    "frequency": 40000000,
+    "pins": {
+      "sclk": "38",
+      "cs": "37",
+      "d0": "39",
+      "d1": "40",
+      "d2": "42",
+      "d3": "43",
+      "rst": "36",
+      "te": "35",
+      "vci_en": "44"
+    }
+  },
+  "touchConfig": {
+    "controller": "cst820",
+    "interface": "i2c",
+    "address": "0x15",
+    "pins": {
+      "sda": "48",
+      "scl": "47",
+      "int": "45",
+      "rst": "46"
+    }
+  },
+  "audioConfig": {
+    "dac": "cs43131",
+    "interface": "i2s",
+    "address": "0x30",
+    "logicVoltage": "1.8V (AXP2101 ALDO1)",
+    "mclkHz": 24576000,
+    "pins": {
+      "sclk": "52",
+      "lrck": "51",
+      "dout": "50",
+      "rst": "53",
+      "sda": "55",
+      "scl": "54"
+    }
+  },
+  "micConfig": {
+    "model": "msm261d4030h1cpm",
+    "interface": "pdm",
+    "channel": "left",
+    "pins": {
+      "clk": "6",
+      "data": "2"
+    }
+  },
+  "pmuConfig": {
+    "model": "axp2101",
+    "interface": "i2c",
+    "address": "0x34",
+    "pins": {
+      "sda": "48",
+      "scl": "47",
+      "irq": "49"
+    }
+  },
+  "imuConfig": {
+    "model": "qmi8658c",
+    "interface": "i2c",
+    "address": "0x6B",
+    "pins": {
+      "sda": "48",
+      "scl": "47"
+    }
+  },
+  "rtcConfig": {
+    "model": "pcf85063atl",
+    "interface": "i2c",
+    "address": "0x51",
+    "pins": {
+      "sda": "48",
+      "scl": "47"
+    }
+  },
+  "sdCardPins": {
+    "clk": "24",
+    "cmd": "25",
+    "d0": "20",
+    "d1": "21",
+    "d2": "22",
+    "d3": "23"
+  },
+  "buttonConfig": {
+    "activeLevel": 0,
+    "pins": {
+      "button": "61"
+    }
+  },
+  "reservedPins": {
+    "usbSerialJtag": [
+      "33",
+      "34"
+    ],
+    "strapping": [
+      "60"
+    ]
+  }
+}
