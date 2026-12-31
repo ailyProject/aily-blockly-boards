@@ -1,0 +1,466 @@
+{
+  "name": "OJ Hachimo",
+  "version": "1.0.0",
+  "description": "OJ Hachimo (OpenJumper Wifiduino S31 Dev + ojshxx10 bottom board + ojmoBph3092 RGB adapter): 2.8-inch 480x640 RGB565 IPS LCD (EP28062S-V1, ST7701S, 640x480 landscape via PPA), GT963/GT911 I2C capacitive touch, 3 mechanical buttons (SW1-SW3), 2-axis analog joystick with click, WS2812 RGB LED (GPIO39), CH343P USB-UART0 + native USB 2.0 HS OTG",
+  "compilerTool": "aily-builder",
+  "core": "esp32:esp32",
+  "mcu": "esp32s31",
+  "type": "esp32:esp32:esp32s31",
+  "compilerParam": "compile -v -b esp32:esp32:esp32s31",
+  "analogPins": [
+    [
+      "GPIO43/JOY_X",
+      "43"
+    ],
+    [
+      "GPIO45/JOY_Y",
+      "45"
+    ]
+  ],
+  "digitalPins": [
+    [
+      "GPIO2/SW1",
+      "2"
+    ],
+    [
+      "GPIO3/SW2",
+      "3"
+    ],
+    [
+      "GPIO4/SW3",
+      "4"
+    ],
+    [
+      "GPIO5/JKEY",
+      "5"
+    ],
+    [
+      "GPIO6/TP_SDA",
+      "6"
+    ],
+    [
+      "GPIO7/TP_SCL",
+      "7"
+    ],
+    [
+      "GPIO8/LCD_SCK",
+      "8"
+    ],
+    [
+      "GPIO9/LCD_R0",
+      "9"
+    ],
+    [
+      "GPIO10/LCD_R1",
+      "10"
+    ],
+    [
+      "GPIO11/LCD_R2",
+      "11"
+    ],
+    [
+      "GPIO12/LCD_R3",
+      "12"
+    ],
+    [
+      "GPIO13/LCD_R4",
+      "13"
+    ],
+    [
+      "GPIO14/LCD_G0",
+      "14"
+    ],
+    [
+      "GPIO15/LCD_G1",
+      "15"
+    ],
+    [
+      "GPIO16/LCD_G2",
+      "16"
+    ],
+    [
+      "GPIO17/LCD_G3",
+      "17"
+    ],
+    [
+      "GPIO18/LCD_G4",
+      "18"
+    ],
+    [
+      "GPIO19/LCD_G5",
+      "19"
+    ],
+    [
+      "GPIO20/LCD_B0",
+      "20"
+    ],
+    [
+      "GPIO21/LCD_B1",
+      "21"
+    ],
+    [
+      "GPIO22/LCD_B2",
+      "22"
+    ],
+    [
+      "GPIO23/LCD_B3",
+      "23"
+    ],
+    [
+      "GPIO24/LCD_B4",
+      "24"
+    ],
+    [
+      "GPIO25/LCD_CS",
+      "25"
+    ],
+    [
+      "GPIO33/LCD_TP_RST",
+      "33"
+    ],
+    [
+      "GPIO34/LCD_SDI",
+      "34"
+    ],
+    [
+      "GPIO35/LCD_HSYNC",
+      "35"
+    ],
+    [
+      "GPIO38/LCD_VSYNC",
+      "38"
+    ],
+    [
+      "GPIO39/WS2812",
+      "39"
+    ],
+    [
+      "GPIO40/LCD_PCLK",
+      "40"
+    ],
+    [
+      "GPIO42/LCD_BL",
+      "42"
+    ],
+    [
+      "GPIO43/JOY_X",
+      "43"
+    ],
+    [
+      "GPIO44/LCD_DE",
+      "44"
+    ],
+    [
+      "GPIO45/JOY_Y",
+      "45"
+    ],
+    [
+      "GPIO58/TX0",
+      "58"
+    ],
+    [
+      "GPIO59/RX0",
+      "59"
+    ],
+    [
+      "GPIO61/BOOT",
+      "61"
+    ]
+  ],
+  "pwmPins": [
+    [
+      "GPIO42/LCD_BL",
+      "42"
+    ]
+  ],
+  "serialPort": [
+    [
+      "Serial",
+      "Serial"
+    ]
+  ],
+  "cdcSerialPort": [
+    [
+      "Serial (USB CDC)",
+      "Serial"
+    ]
+  ],
+  "serialPins": {
+    "Serial": [
+      [
+        "RX",
+        "59"
+      ],
+      [
+        "TX",
+        "58"
+      ]
+    ]
+  },
+  "serialSpeed": [
+    [
+      "1200",
+      "1200"
+    ],
+    [
+      "9600",
+      "9600"
+    ],
+    [
+      "14400",
+      "14400"
+    ],
+    [
+      "19200",
+      "19200"
+    ],
+    [
+      "38400",
+      "38400"
+    ],
+    [
+      "57600",
+      "57600"
+    ],
+    [
+      "115200",
+      "115200"
+    ],
+    [
+      "230400",
+      "230400"
+    ],
+    [
+      "460800",
+      "460800"
+    ],
+    [
+      "921600",
+      "921600"
+    ]
+  ],
+  "spi": [
+    [
+      "SPI LCD Init",
+      "SPI"
+    ]
+  ],
+  "spiPins": {
+    "SPI": [
+      [
+        "MOSI",
+        "34"
+      ],
+      [
+        "MISO",
+        ""
+      ],
+      [
+        "SCK",
+        "8"
+      ],
+      [
+        "SS",
+        "25"
+      ]
+    ]
+  },
+  "spiClockDivide": [
+    [
+      "2 (8MHz)",
+      "SPI_CLOCK_DIV2"
+    ],
+    [
+      "4 (4MHz)",
+      "SPI_CLOCK_DIV4"
+    ],
+    [
+      "8 (2MHz)",
+      "SPI_CLOCK_DIV8"
+    ],
+    [
+      "16 (1MHz)",
+      "SPI_CLOCK_DIV16"
+    ],
+    [
+      "32 (500KHz)",
+      "SPI_CLOCK_DIV32"
+    ],
+    [
+      "64 (250KHz)",
+      "SPI_CLOCK_DIV64"
+    ],
+    [
+      "128 (125KHz)",
+      "SPI_CLOCK_DIV128"
+    ]
+  ],
+  "i2c": [
+    [
+      "I2C Touch",
+      "Wire"
+    ]
+  ],
+  "i2cPins": {
+    "Wire": [
+      [
+        "SDA",
+        "6"
+      ],
+      [
+        "SCL",
+        "7"
+      ]
+    ]
+  },
+  "i2cSpeed": [
+    [
+      "100kHz",
+      "100000L"
+    ],
+    [
+      "400kHz",
+      "400000L"
+    ],
+    [
+      "800kHz",
+      "800000L"
+    ]
+  ],
+  "interruptPins": [
+    [
+      "GPIO2/SW1",
+      "2"
+    ],
+    [
+      "GPIO3/SW2",
+      "3"
+    ],
+    [
+      "GPIO4/SW3",
+      "4"
+    ],
+    [
+      "GPIO5/JKEY",
+      "5"
+    ],
+    [
+      "GPIO61/BOOT",
+      "61"
+    ]
+  ],
+  "interruptMode": [
+    [
+      "RISING",
+      "RISING"
+    ],
+    [
+      "FALLING",
+      "FALLING"
+    ],
+    [
+      "CHANGE",
+      "CHANGE"
+    ],
+    [
+      "ONLOW",
+      "ONLOW"
+    ],
+    [
+      "ONHIGH",
+      "ONHIGH"
+    ],
+    [
+      "ONLOW_WE",
+      "ONLOW_WE"
+    ],
+    [
+      "ONHIGH_WE",
+      "ONHIGH_WE"
+    ]
+  ],
+  "displayConfig": {
+    "controller": "st7701s",
+    "panel": "EP28062S-V1",
+    "interface": "rgb",
+    "width": 480,
+    "height": 640,
+    "pclkHz": 16000000,
+    "pins": {
+      "cs": "25",
+      "sclk": "8",
+      "sdi": "34",
+      "rst": "33",
+      "bl": "42",
+      "pclk": "40",
+      "hsync": "35",
+      "vsync": "38",
+      "de": "44",
+      "b0": "20",
+      "b1": "21",
+      "b2": "22",
+      "b3": "23",
+      "b4": "24",
+      "g0": "14",
+      "g1": "15",
+      "g2": "16",
+      "g3": "17",
+      "g4": "18",
+      "g5": "19",
+      "r0": "9",
+      "r1": "10",
+      "r2": "11",
+      "r3": "12",
+      "r4": "13"
+    }
+  },
+  "touchConfig": {
+    "controller": "gt963",
+    "compatibleControllers": [
+      "gt911"
+    ],
+    "interface": "i2c",
+    "address": "0x5D",
+    "fallbackAddress": "0x14",
+    "pins": {
+      "sda": "6",
+      "scl": "7",
+      "rst": "33",
+      "int": "-1"
+    }
+  },
+  "joystickConfig": {
+    "type": "analog_2axis",
+    "divider": "1/2",
+    "activeLevel": 0,
+    "pins": {
+      "x": "43",
+      "y": "45",
+      "key": "5"
+    }
+  },
+  "buttonConfig": {
+    "activeLevel": 0,
+    "pins": {
+      "sw1": "2",
+      "sw2": "3",
+      "sw3": "4",
+      "jkey": "5",
+      "boot": "61"
+    }
+  },
+  "ws2812Pin": "39",
+  "ws2812Config": {
+    "count": 1,
+    "pins": {
+      "din": "39"
+    }
+  },
+  "reservedPins": {
+    "strapping": [
+      "36",
+      "37",
+      "60"
+    ]
+  }
+}
